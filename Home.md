@@ -1,5 +1,3 @@
-# analyzeR
-
 **analyzeR** is an open-source SonarQube plugin for automated software analysis and measurement of R packages written using one (or a combination of) the following OO implementations in R: _S3_, _S4_, and/or _R6_. It is built on the [SonarQube Plugin Example](https://github.com/SonarSource/sonar-custom-plugin-example)
 
 The resulting measurements are presented through the SonarQube interface to improve readability and comparisons with other outputs.
